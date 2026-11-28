@@ -1,1 +1,12 @@
-{% extends 'portfolio/base.html' %}{% block title %}{{ post.title }} — {{ profile.name }}{% endblock %}{% block content %}<article class="wrap article-page"><a class="text-link" href="/blog/">← Back to writing</a><header class="article-header"><span class="badge glacier">{{ post.category }}</span><time class="post-date">{{ post.date }}</time><h1 class="section-title">{{ post.title }}</h1><p>{{ post.excerpt }}</p><div class="tags">{% for tag in post.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}</div></header><div class="article-content">{% for paragraph in post.content %}<p>{{ paragraph }}</p>{% endfor %}</div><div class="article-author"><span class="eyebrow">// written by</span><p>{{ profile.name }} · Computer Engineering student and applied AI builder</p></div></article>{% endblock %}
+{% extends 'portfolio/base.html' %}{% block title %}
+{{ post.title }} — {{ profile.name }}{% endblock %}
+{% block content %}
+<article class="wrap article-page"><a class="text-link" href="/blog/">← Back to writing</a>
+    <header class="article-header"><span class="badge glacier">{{ post.category }}
+
+    </span><time class="post-date">{{ post.date }}</time><h1 class="section-title">{{ post.title }}</h1><p>{{ post.excerpt }}</p>
+    <div class="tags">{% for tag in post.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}</div></header><div class="article-content">
+        {% for paragraph in post.content %}
+        <p>{{ paragraph }}</p>{% endfor %}</div>
+        <div class="article-author"><span class="eyebrow">// written by</span><p>{{ profile.name }} · Computer Engineering student and applied AI builder</p></div>
+</article>{% endblock %}
